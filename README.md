@@ -1,7 +1,6 @@
-# Python-Data-Toolkit
+# 📊 Python-Data-Toolkit
 A desktop toolkit for intelligent data cleaning and analysis.
 
-# 📊 Python Data Toolkit
 
 ### A Python Desktop Toolkit for Data Cleaning and Data Analysis
 
